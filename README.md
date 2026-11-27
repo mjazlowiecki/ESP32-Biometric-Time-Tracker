@@ -34,13 +34,13 @@ The hardware was designed from scratch using **Altium Designer**.
 ![Inside the device, Top](Docs/Images/Interior_Top_Art.png) 
 
 ![Inside the device, Bottom](Docs/Images/Interior_Bottom_Art.png) 
-## 💻 Software details
+##  Software details
 Developed strictly using **ESP-IDF** (FreeRTOS based).
 * Implements a non-blocking state machine in the main task.
 * Interrupt Service Routines (ISRs) handle rotary encoder inputs.
 * Employs `esp_vfs_fat` for SD Card FAT32 file system mapping.
 
-## 🚀 How to build
+##  How to build
 This project uses the standard ESP-IDF CMake build system.
 1. Clone this repository.
 2. Navigate to the components folder: `cd Software/components`
@@ -48,5 +48,5 @@ This project uses the standard ESP-IDF CMake build system.
 4. Open the project in VS Code with the ESP-IDF extension.
 5. Run `idf.py build` and `idf.py flash`.
 
-## 🎓 About
+##  About
 This project was initially developed as an academic assignment (Grade: 5.0) and is currently being expanded into a cloud-connected IoT system.
